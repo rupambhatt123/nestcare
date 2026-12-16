@@ -19,10 +19,8 @@ export default function About({ data }: AboutProps) {
   const pathname = usePathname();
   const isAboutPage = pathname === "/about";
 
-  const buttonLabel =
-    data.buttonLabel || data.buttons?.[0]?.label || "More About Us";
-  const buttonHref =
-    data.buttonHref || data.buttons?.[0]?.href || "/about";
+  const buttonLabel = data.buttonLabel || data.buttons?.[0]?.label;
+  const buttonHref = data.buttonHref || data.buttons?.[0]?.href;
 
   return (
     <section className="relative overflow-hidden py-8 lg:py-11 bg-gradient-to-br from-orange-50/50 via-white to-orange-50/40">
@@ -49,11 +47,11 @@ export default function About({ data }: AboutProps) {
           transition={{ duration: 0.4 }}
           className="relative"
         >
-          <div className="rounded-xl overflow-hidden shadow-sm border border-orange-100/80 aspect-[16/10]">
+          <div className="rounded-xl overflow-hidden shadow-sm border border-orange-100/80 aspect-[16/11]">
             <img
               src={data.image}
               alt={`${data.title} ${data.titleHighlight}`}
-              className="w-full h-full object-cover"
+              className="w-full h-full object-cover object-top"
             />
           </div>
 
@@ -114,7 +112,7 @@ export default function About({ data }: AboutProps) {
             ))}
           </ul>
 
-          {!isAboutPage && (
+          {!isAboutPage && buttonLabel && buttonHref && (
             <div className="pt-2">
               <Link
                 href={buttonHref}

@@ -17,9 +17,11 @@ export interface PageBannerProps {
 
 export default function PageBanner({
   title,
-  titleHighlight,
   breadcrumbs,
 }: PageBannerProps) {
+  const lastCrumbLabel = breadcrumbs[breadcrumbs.length - 1]?.label;
+  const heading = lastCrumbLabel || title;
+
   return (
     <section className="relative py-8 sm:py-10 bg-gradient-to-r from-orange-50/90 via-amber-50/40 to-orange-50/80 border-b border-orange-100 overflow-hidden">
       <div className="pointer-events-none absolute -top-16 -right-16 w-56 h-56 rounded-full bg-orange-200/35 blur-3xl" />
@@ -52,14 +54,10 @@ export default function PageBanner({
         </nav>
 
         <h1 className="text-2xl sm:text-4xl font-light text-slate-950 tracking-[-0.03em] leading-tight">
-          {title}{" "}
-          {titleHighlight && (
-            <span className="font-normal text-orange-600">
-              {titleHighlight}
-            </span>
-          )}
+          {heading}
         </h1>
       </div>
     </section>
   );
 }
+
