@@ -1,6 +1,7 @@
 import React from "react";
 import websiteData from "@/data/websiteData.json";
 import { WebsiteData } from "@/types/website";
+import PageBanner from "@/components/PageBanner";
 import Offers from "@/components/Offers";
 import Quote from "@/components/Quote";
 
@@ -14,6 +15,14 @@ export default function OffersPage() {
 
   return (
     <div className="w-full">
+      <PageBanner
+        title="Special"
+        titleHighlight="Offers"
+        breadcrumbs={[
+          { label: "Home", href: "/" },
+          { label: "Offers" },
+        ]}
+      />
       <Offers data={offersData} />
       {quoteData && (
         <Quote

@@ -1,15 +1,29 @@
 "use client";
 
 import React from "react";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { motion } from "framer-motion";
-import { CheckCircle2, Award } from "lucide-react";
+import { CheckCircle2, Award, ArrowRight } from "lucide-react";
 import { AboutVariant } from "@/types/website";
 
 interface AboutProps {
-  data: AboutVariant;
+  data: AboutVariant & {
+    buttonLabel?: string;
+    buttonHref?: string;
+    buttons?: { label: string; href: string }[];
+  };
 }
 
 export default function About({ data }: AboutProps) {
+  const pathname = usePathname();
+  const isAboutPage = pathname === "/about";
+
+  const buttonLabel =
+    data.buttonLabel || data.buttons?.[0]?.label || "More About Us";
+  const buttonHref =
+    data.buttonHref || data.buttons?.[0]?.href || "/about";
+
   return (
     <section className="relative overflow-hidden py-8 lg:py-11 bg-gradient-to-br from-orange-50/50 via-white to-orange-50/40">
       <div
@@ -99,6 +113,18 @@ export default function About({ data }: AboutProps) {
               </li>
             ))}
           </ul>
+
+          {!isAboutPage && (
+            <div className="pt-2">
+              <Link
+                href={buttonHref}
+                className="inline-flex items-center gap-2 rounded-full bg-orange-600 px-5 py-2.5 text-xs sm:text-sm font-medium text-white shadow-xs transition hover:bg-orange-700"
+              >
+                <span>{buttonLabel}</span>
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+            </div>
+          )}
         </motion.div>
       </div>
     </section>

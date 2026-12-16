@@ -138,8 +138,8 @@
               "address": "401 Congress Ave, Suite 1500, Austin, TX 78701, USA",
               "phone": "+1 000 000 000",
               "email": "support@xyz.com",
-              "quoteButtonText": "BOOK A SERVICE",
-              "quoteButtonLink": "/book"
+              "quoteButtonText": " ",
+              "quoteButtonLink": " "
             }
           }
         },
@@ -148,10 +148,10 @@
             "NestHeader1": {
               "logo": "/logo.png",
               "navLinks": [
-                { "title": "HOME", "path": "/" },
-                { "title": "ABOUT US", "path": "/about" },
+                { "title": "Home", "path": "/" },
+                { "title": "About Us", "path": "/about" },
                 {
-                  "title": "SERVICES",
+                  "title": "Services",
                   "path": "/services",
                   "children": [
                     { "title": "AC Repair & Service", "path": "/services/ac-repair" },
@@ -168,14 +168,14 @@
                     { "title": "Smart Home Setup", "path": "/services/smart-home" }
                   ]
                 },
-                { "title": "OFFERS", "path": "/offers" },
-                { "title": "CITIES", "path": "/cities" },
-                { "title": "BLOG", "path": "/blog" },
-                { "title": "GALLERY", "path": "/gallery" },
-                { "title": "CONTACT US", "path": "/contact" }
+                { "title": "Offers", "path": "/offers" },
+                { "title": "Cities", "path": "/cities" },
+                { "title": "Blog", "path": "/blog" },
+                { "title": "Gallery", "path": "/gallery" },
+                { "title": "Contact Us", "path": "/contact" }
               ],
               "ctaButton": {
-                "text": "GET A QUOTE",
+                "text": "Get a Quote",
                 "path": "/quote"
               }
             }
@@ -1472,7 +1472,7 @@
             "NestFAQ1": {
               "badge": "FAQ",
               "title": "Frequently Asked Questions",
-              "description": "Quick answers about booking, technician safety, pricing, and warranty.",
+              "description": " ",
               "sidebarImage": "/hero.webp",
               "supportCard": {
                 "title": "Still have a question?",
@@ -1506,7 +1506,7 @@
             "NestContact1": {
               "badge": "CONTACT US",
               "title": "We Are Here to Help With Your Home",
-              "description": "Have a question about a service, combo, or booking? Connect with us anytime.",
+              "description": " ",
               "office": {
                 "title": "Our Office",
                 "address": "401 Congress Ave, Suite 1500, Austin, TX 78701, USA"

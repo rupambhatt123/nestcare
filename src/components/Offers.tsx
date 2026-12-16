@@ -67,7 +67,7 @@ export default function Offers({ data }: OffersProps) {
             </p>
           </motion.div>
 
-          <div className="grid grid-cols-1 gap-4 sm:gap-5">
+          <div className="grid grid-cols-1 gap-4">
             {items.map((offer, idx) => (
               <motion.div
                 key={offer.id ?? idx}
@@ -75,9 +75,9 @@ export default function Offers({ data }: OffersProps) {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: "some" }}
                 transition={{ duration: 0.35, delay: idx * 0.06 }}
-                className="group rounded-2xl bg-white border border-orange-100 hover:border-orange-300 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col sm:flex-row"
+                className="group rounded-2xl bg-white border border-orange-100 hover:border-orange-300 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col sm:flex-row sm:items-stretch"
               >
-                <div className="w-full sm:w-60 md:w-72 h-44 sm:h-auto shrink-0 relative overflow-hidden bg-orange-50">
+                <div className="w-full sm:w-60 md:w-72 h-40 sm:h-44 shrink-0 relative overflow-hidden bg-orange-50">
                   <img
                     src={offer.image}
                     alt={offer.title}
@@ -85,20 +85,20 @@ export default function Offers({ data }: OffersProps) {
                   />
                 </div>
 
-                <div className="p-4 sm:p-6 flex-1 flex flex-col justify-between gap-4">
-                  <div className="space-y-1.5">
+                <div className="px-4 py-3.5 sm:px-6 sm:py-4 flex-1 flex flex-col justify-between gap-2.5">
+                  <div className="space-y-1">
                     <span className="inline-block text-[10px] font-semibold uppercase tracking-[0.08em] px-2.5 py-0.5 rounded-full bg-orange-50 text-orange-700 border border-orange-200">
                       {offer.tag}
                     </span>
-                    <h3 className="text-lg sm:text-2xl font-normal tracking-[-0.02em] text-slate-900 group-hover:text-orange-600 transition-colors">
+                    <h3 className="text-lg sm:text-xl font-normal tracking-[-0.02em] text-slate-900 group-hover:text-orange-600 transition-colors leading-snug">
                       {offer.title}
                     </h3>
-                    <p className="text-xs sm:text-sm font-light text-slate-600 leading-relaxed">
+                    <p className="text-xs sm:text-sm font-light text-slate-600 leading-snug line-clamp-1">
                       {offer.subtitle}
                     </p>
                   </div>
 
-                  <div className="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-orange-100">
+                  <div className="flex flex-wrap items-center justify-between gap-3 pt-2.5 border-t border-orange-100">
                     <div className="flex items-baseline gap-2.5">
                       <span className="text-xl sm:text-2xl font-medium text-orange-600">
                         {offer.price}
@@ -110,7 +110,7 @@ export default function Offers({ data }: OffersProps) {
 
                     <Link
                       href={resolveOfferHref(offer)}
-                      className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-orange-600 hover:bg-orange-700 text-white text-xs font-semibold tracking-[0.06em] uppercase transition-colors"
+                      className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-orange-600 hover:bg-orange-700 text-white text-xs font-semibold tracking-[0.06em] uppercase transition-colors"
                     >
                       <span>{data?.ctaText ?? "Claim Offer"}</span>
                       <ArrowRight className="w-3.5 h-3.5" />

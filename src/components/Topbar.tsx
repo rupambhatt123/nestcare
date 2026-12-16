@@ -3,7 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { MapPin, Phone, Mail, ArrowUpRight } from "lucide-react";
+import { MapPin, Phone, Mail } from "lucide-react";
 import { TopbarVariant } from "@/types/website";
 
 interface TopbarProps {
@@ -54,7 +54,6 @@ export default function Topbar({ data }: TopbarProps) {
             className="inline-flex items-center gap-1 font-semibold tracking-wider text-orange-400 hover:text-orange-300 transition-colors"
           >
             <span>{data.quoteButtonText}</span>
-            <ArrowUpRight className="w-3.5 h-3.5" />
           </Link>
         </div>
       </div>
