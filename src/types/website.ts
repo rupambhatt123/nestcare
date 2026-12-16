@@ -1,7 +1,9 @@
 export interface SocialLinks {
-  facebook: string;
-  instagram: string;
-  whatsapp: string;
+  facebook?: string;
+  instagram?: string;
+  whatsapp?: string;
+  youtube?: string;
+  [key: string]: string | undefined;
 }
 
 export interface NavLink {
@@ -34,13 +36,13 @@ export interface FooterVariant {
   phone: string;
   email: string;
   copyright: string;
-  privacyPolicyLabel?: string;
-  privacyPolicyHref?: string;
-  termsLabel?: string;
-  termsHref?: string;
-  poweredByLabel?: string;
-  poweredByBrand?: string;
-  poweredByHref?: string;
+  privacyPolicyLabel: string;
+  privacyPolicyHref: string;
+  termsLabel: string;
+  termsHref: string;
+  poweredByLabel: string;
+  poweredByBrand: string;
+  poweredByHref: string;
 }
 
 export interface PageBannerItem {
