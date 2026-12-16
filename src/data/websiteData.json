@@ -1,0 +1,1600 @@
+{
+  "common": {
+    "siteName": "NestCare",
+    "tagline": "HOME SERVICES",
+    "phone": "+1 000 000 000",
+    "email": "support@xyz.com",
+    "address": "401 Congress Ave, Suite 1500, Austin, TX 78701, USA",
+    "socialLinks": {
+      "facebook": "https://facebook.com",
+      "instagram": "https://instagram.com",
+      "whatsapp": "https://whatsapp.com"
+    }
+  },
+  "categories": {
+    "HomeServices": {
+      "templateComponents": {
+        "template-1": {
+          "shared": {
+            "Topbar": "NestTopbar1",
+            "Header": "NestHeader1",
+            "Footer": "NestFooter1"
+          },
+          "pages": {
+            "home": {
+              "components": [
+                { "key": "Banner", "component": "NestBanner1" },
+                { "key": "About", "component": "NestAbout1" },
+                { "key": "Services", "component": "NestServices1" },
+                { "key": "WhyChooseUs", "component": "NestWhyChooseUs1" },
+                { "key": "Offers", "component": "NestOffers1" },
+                { "key": "Blog", "component": "NestBlog1" },
+                { "key": "FAQ", "component": "NestFAQ1" },
+                { "key": "Testimonials", "component": "NestTestimonials1" }
+              ]
+            },
+            "about": {
+              "components": [
+                { "key": "About", "component": "NestAbout1" },
+                { "key": "WhyChooseUs", "component": "NestWhyChooseUs1" },
+                { "key": "Testimonials", "component": "NestTestimonials1" }
+              ]
+            },
+            "services": {
+              "components": [
+                { "key": "Services", "component": "NestServices1" },
+                { "key": "Offers", "component": "NestOffers1" },
+                { "key": "WhyChooseUs", "component": "NestWhyChooseUs1" },
+                { "key": "Quote", "component": "NestQuote1" }
+              ]
+            },
+            "serviceDetail": {
+              "components": [
+                { "key": "ServiceDetailPage", "component": "NestServiceDetail1" },
+                { "key": "Quote", "component": "NestQuote1" },
+                { "key": "FAQ", "component": "NestFAQ1" }
+              ]
+            },
+            "offers": {
+              "components": [
+                { "key": "Offers", "component": "NestOffers1" },
+                { "key": "Quote", "component": "NestQuote1" },
+                { "key": "FAQ", "component": "NestFAQ1" }
+              ]
+            },
+            "gallery": {
+              "components": [
+                { "key": "Gallery", "component": "NestGallery1" }
+              ]
+            },
+            "blog": {
+              "components": [
+                { "key": "Blog", "component": "NestBlog1" }
+              ]
+            },
+            "blogDetail": {
+              "components": [
+                { "key": "BlogDetailPage", "component": "NestBlogDetail1" }
+              ]
+            },
+            "contact": {
+              "components": [
+                { "key": "Contact", "component": "NestContact1" },
+                { "key": "FAQ", "component": "NestFAQ1" }
+              ]
+            },
+            "quote": {
+              "components": [
+                { "key": "Quote", "component": "NestQuote1" },
+                { "key": "FAQ", "component": "NestFAQ1" }
+              ]
+            },
+            "book": {
+              "components": [
+                { "key": "Quote", "component": "NestQuote1" },
+                { "key": "FAQ", "component": "NestFAQ1" }
+              ]
+            },
+            "checkout": {
+              "components": [
+                { "key": "Quote", "component": "NestQuote1" }
+              ]
+            },
+            "myBookings": {
+              "components": [
+                { "key": "Testimonials", "component": "NestTestimonials1" },
+                { "key": "FAQ", "component": "NestFAQ1" }
+              ]
+            },
+            "cities": {
+              "components": [
+                { "key": "WhyChooseUs", "component": "NestWhyChooseUs1" },
+                { "key": "Contact", "component": "NestContact1" }
+              ]
+            },
+            "faq": {
+              "components": [
+                { "key": "FAQ", "component": "NestFAQ1" },
+                { "key": "Quote", "component": "NestQuote1" }
+              ]
+            },
+            "privacyPolicy": {
+              "components": [
+                { "key": "Contact", "component": "NestContact1" }
+              ]
+            },
+            "terms": {
+              "components": [
+                { "key": "Contact", "component": "NestContact1" }
+              ]
+            }
+          }
+        }
+      },
+      "sections": {
+        "Topbar": {
+          "variants": {
+            "NestTopbar1": {
+              "address": "401 Congress Ave, Suite 1500, Austin, TX 78701, USA",
+              "phone": "+1 000 000 000",
+              "email": "support@xyz.com",
+              "quoteButtonText": "BOOK A SERVICE",
+              "quoteButtonLink": "/book"
+            }
+          }
+        },
+        "Header": {
+          "variants": {
+            "NestHeader1": {
+              "logo": "/logo.png",
+              "navLinks": [
+                { "title": "HOME", "path": "/" },
+                { "title": "ABOUT US", "path": "/about" },
+                {
+                  "title": "SERVICES",
+                  "path": "/services",
+                  "children": [
+                    { "title": "AC Repair & Service", "path": "/services/ac-repair" },
+                    { "title": "Plumbing", "path": "/services/plumbing" },
+                    { "title": "Electrical", "path": "/services/electrical" },
+                    { "title": "Deep Cleaning", "path": "/services/deep-cleaning" },
+                    { "title": "Carpentry", "path": "/services/carpentry" },
+                    { "title": "Appliance Repair", "path": "/services/appliance-repair" },
+                    { "title": "Home Painting", "path": "/services/painting" },
+                    { "title": "Pest Control", "path": "/services/pest-control" },
+                    { "title": "RO Water Purifier", "path": "/services/ro-water-purifier" },
+                    { "title": "Salon at Home", "path": "/services/salon-at-home" },
+                    { "title": "Packers & Movers", "path": "/services/packers-movers" },
+                    { "title": "Smart Home Setup", "path": "/services/smart-home" }
+                  ]
+                },
+                { "title": "OFFERS", "path": "/offers" },
+                { "title": "CITIES", "path": "/cities" },
+                { "title": "BLOG", "path": "/blog" },
+                { "title": "GALLERY", "path": "/gallery" },
+                { "title": "CONTACT US", "path": "/contact" }
+              ],
+              "ctaButton": {
+                "text": "GET A QUOTE",
+                "path": "/quote"
+              }
+            }
+          }
+        },
+        "PageBanners": {
+          "variants": {
+            "NestPageBanner1": {
+              "homeLabel": "Home",
+              "homeHref": "/",
+              "pages": {
+                "about": {
+                  "title": "About",
+                  "titleHighlight": "NestCare",
+                  "currentLabel": "About Us"
+                },
+                "services": {
+                  "title": "Our",
+                  "titleHighlight": "Services",
+                  "currentLabel": "Services"
+                },
+                "offers": {
+                  "title": "Combos &",
+                  "titleHighlight": "Offers",
+                  "currentLabel": "Offers"
+                },
+                "cities": {
+                  "title": "Service Locations in",
+                  "titleHighlight": "USA",
+                  "currentLabel": "Cities"
+                },
+                "blog": {
+                  "title": "Home Care",
+                  "titleHighlight": "Blog",
+                  "currentLabel": "Blog"
+                },
+                "gallery": {
+                  "title": "Work",
+                  "titleHighlight": "Gallery",
+                  "currentLabel": "Gallery"
+                },
+                "contact": {
+                  "title": "Contact",
+                  "titleHighlight": "Us",
+                  "currentLabel": "Contact Us"
+                },
+                "quote": {
+                  "title": "Get a",
+                  "titleHighlight": "Free Quote",
+                  "currentLabel": "Get a Quote"
+                },
+                "book": {
+                  "title": "Book a",
+                  "titleHighlight": "Service",
+                  "currentLabel": "Book Service"
+                },
+                "checkout": {
+                  "title": "Service",
+                  "titleHighlight": "Checkout",
+                  "currentLabel": "Checkout"
+                },
+                "myBookings": {
+                  "title": "My",
+                  "titleHighlight": "Bookings",
+                  "currentLabel": "My Bookings"
+                },
+                "faq": {
+                  "title": "Frequently Asked",
+                  "titleHighlight": "Questions",
+                  "currentLabel": "FAQ"
+                },
+                "privacyPolicy": {
+                  "title": "Privacy",
+                  "titleHighlight": "Policy",
+                  "currentLabel": "Privacy Policy"
+                },
+                "terms": {
+                  "title": "Terms &",
+                  "titleHighlight": "Conditions",
+                  "currentLabel": "Terms & Conditions"
+                }
+              }
+            }
+          }
+        },
+        "Banner": {
+          "variants": {
+            "NestBanner1": {
+              "badge": "VERIFIED HOME EXPERTS",
+              "titleLine1": "Fast & Reliable",
+              "titleHighlight": "Home Services",
+              "titleLine2": "At Your Doorstep",
+              "description": "Book background-verified technicians for AC repair, plumbing, electrical, deep cleaning, and more with upfront pricing.",
+              "backgroundImage": "/hero.webp",
+              "buttons": [
+                { "label": "BOOK A SERVICE", "href": "/book" },
+                { "label": "GET A QUOTE", "href": "/quote" }
+              ]
+            }
+          }
+        },
+        "About": {
+          "variants": {
+            "NestAbout1": {
+              "badge": "About NestCare",
+              "title": "Trusted Care For",
+              "titleHighlight": "Modern Homes",
+              "subtitle": "Skilled technicians, transparent pricing, and punctual service at your doorstep.",
+              "description": "From routine maintenance to urgent repairs, we deliver clean and dependable home solutions across every room.",
+              "highlights": [
+                "Background-verified and trained professionals",
+                "Upfront estimates with zero hidden charges",
+                "On-time arrival and post-service support"
+              ],
+              "image": "/s10.webp",
+              "experienceYears": "20+ Years",
+              "experienceLabel": "Trusted Experience"
+            }
+          }
+        },
+        "Services": {
+          "variants": {
+            "NestServices1": {
+              "badge": "OUR SERVICES",
+              "title": "Complete Home & Living Solutions",
+              "description": "Choose from 12 specialized household service categories tailored to daily repairs, care, and upgrades.",
+              "detailLayout": {
+                "sidebarTitle": "Our Services",
+                "startingPriceLabel": "Starting from",
+                "helpCardImage": "/about.webp",
+                "helpCardTitle": "Need Help?",
+                "helpCardSubtitle": "Talk to Our Home Experts",
+                "helpCardDescription": "Get clear estimates and same-day scheduling tailored to your home needs.",
+                "helpCardCtaText": "Book This Service"
+              },
+              "items": [
+                {
+                  "slug": "ac-repair",
+                  "name": "AC Repair & Service",
+                  "priceFrom": "$79",
+                  "image": "/s1.webp",
+                  "secondaryImage": "/s1.webp",
+                  "checklistImage": "/s1.webp",
+                  "heading": "AC Servicing, Gas Refill",
+                  "headingHighlight": "& Installation",
+                  "desc1": "Beat peak summer heat with deep jet-pump AC servicing, cooling diagnostics, and leak repairs carried out by certified HVAC technicians.",
+                  "overviewTitle": "What Is Included in AC Service?",
+                  "desc2": "Our technicians thoroughly clean indoor evaporator coils, outdoor condenser fins, drain trays, and filters using mess-free protective jackets.",
+                  "desc3": "We also check refrigerant pressure, compressor amperage, and thermostat response to restore fast, energy-efficient cooling without surprise breakdowns.",
+                  "quickStats": [
+                    { "topLabel": "Background", "label": "Verified Techs" },
+                    { "topLabel": "Average Time", "label": "45–60 Mins" },
+                    { "topLabel": "Upfront", "label": "Rate Card" },
+                    { "topLabel": "Coverage", "label": "30-Day Warranty" }
+                  ],
+                  "benefitsTitle": "Benefits of Professional AC Care",
+                  "benefits": [
+                    "Stronger & Faster Cooling",
+                    "Lower Monthly Power Bills",
+                    "Zero Indoor Water Dripping",
+                    "Extended Compressor Life"
+                  ],
+                  "checklistTitle": "When Should You Book AC Service?",
+                  "keyBenefits": [
+                    "Foam and jet-pump coil cleaning",
+                    "Cooling efficiency and gas pressure check",
+                    "Split and window AC install/un-install",
+                    "30-day service warranty"
+                  ],
+                  "idealFor": [
+                    "Warm air blowing despite low thermostat settings",
+                    "Water dripping from the indoor unit wall panel",
+                    "Unusual rattling or humming sounds during startup",
+                    "Seasonal tune-up before peak summer usage",
+                    "Musty odor coming from indoor air vents"
+                  ],
+                  "processTitle": "How AC Service Works",
+                  "processSubtitle": "A clean, step-by-step inspection and servicing workflow.",
+                  "processSteps": [
+                    {
+                      "title": "System Check",
+                      "description": "Inspect airflow, gas pressure, and thermostat performance."
+                    },
+                    {
+                      "title": "Jet-Pump Wash",
+                      "description": "Deep clean coils, filters, and drain lines with protective covers."
+                    },
+                    {
+                      "title": "Gas & Part Tune",
+                      "description": "Top up refrigerant or replace worn capacitors if approved."
+                    },
+                    {
+                      "title": "Final Cooling Test",
+                      "description": "Verify vent temperature drop and clean the work area."
+                    }
+                  ]
+                },
+                {
+                  "slug": "plumbing",
+                  "name": "Plumbing",
+                  "priceFrom": "$49",
+                  "image": "/s2.webp",
+                  "secondaryImage": "/s2.webp",
+                  "checklistImage": "/s2.webp",
+                  "heading": "Leak Repair, Fittings",
+                  "headingHighlight": "& Drainage Solutions",
+                  "desc1": "Dripping faucets, slow-draining sinks, and running toilets waste water and damage cabinetry—our plumbers resolve them cleanly in one visit.",
+                  "overviewTitle": "Complete Household Plumbing Care",
+                  "desc2": "From cartridge replacements and angle valve upgrades to pipe joint sealing and washbasin trap cleaning, we arrive stocked with common fittings.",
+                  "desc3": "Every repair is pressure-tested before wrap-up so your kitchen, laundry, and bath fixtures stay leak-free and reliable.",
+                  "quickStats": [
+                    { "topLabel": "Licensed", "label": "Plumbing Pros" },
+                    { "topLabel": "Response", "label": "Same-Day Slots" },
+                    { "topLabel": "Pricing", "label": "Upfront Quote" },
+                    { "topLabel": "Workmanship", "label": "30-Day Warranty" }
+                  ],
+                  "benefitsTitle": "Benefits of Timely Plumbing Repair",
+                  "benefits": [
+                    "Prevents Cabinet Water Damage",
+                    "Stops Silent Water Waste",
+                    "Restores Smooth Drain Flow",
+                    "Clean & Mess-Free Execution"
+                  ],
+                  "checklistTitle": "Common Issues We Fix",
+                  "keyBenefits": [
+                    "Tap, mixer, valve, and flush repairs",
+                    "Pipe leakage detection and sealing",
+                    "Drainage and washbasin unclogging",
+                    "Neat post-work cleanup"
+                  ],
+                  "idealFor": [
+                    "Constantly dripping kitchen or bathroom faucets",
+                    "Clogged sink drains and slow-draining shower traps",
+                    "Running toilet cisterns or weak flush pressure",
+                    "New faucet, showerhead, or water-line hookups",
+                    "Under-sink P-trap and supply valve leaks"
+                  ],
+                  "processTitle": "How Plumbing Service Works",
+                  "processSubtitle": "Fast diagnosis, upfront parts quote, and pressure-tested repairs.",
+                  "processSteps": [
+                    {
+                      "title": "Leak Diagnosis",
+                      "description": "Trace the exact source of drips, pressure loss, or blockage."
+                    },
+                    {
+                      "title": "Upfront Estimate",
+                      "description": "Confirm labor and any needed replacement parts first."
+                    },
+                    {
+                      "title": "Precision Repair",
+                      "description": "Replace seals, valves, or clear lines with proper tools."
+                    },
+                    {
+                      "title": "Pressure Test",
+                      "description": "Run water flow checks and wipe down the work area."
+                    }
+                  ]
+                },
+                {
+                  "slug": "electrical",
+                  "name": "Electrical",
+                  "priceFrom": "$49",
+                  "image": "/s10.webp",
+                  "secondaryImage": "/s10.webp",
+                  "checklistImage": "/s11.webp",
+                  "heading": "Wiring, Switchboards,",
+                  "headingHighlight": "MCB & Lighting",
+                  "desc1": "Safe electrical maintenance protects your appliances and prevents short-circuit hazards with certified, safety-equipped electricians.",
+                  "overviewTitle": "Safe Electrical Repairs & Installations",
+                  "desc2": "Whether you need a tripped breaker diagnosed, dimmer switches installed, or ceiling fans mounted, our technicians follow strict load and earthing standards.",
+                  "desc3": "We isolate circuits safely, test voltage stability, and leave every switchboard and fixture neatly aligned.",
+                  "quickStats": [
+                    { "topLabel": "Certified", "label": "Electricians" },
+                    { "topLabel": "Safety", "label": "Insulated Tools" },
+                    { "topLabel": "Estimates", "label": "Clear Pricing" },
+                    { "topLabel": "Coverage", "label": "30-Day Warranty" }
+                  ],
+                  "benefitsTitle": "Benefits of Certified Electrical Care",
+                  "benefits": [
+                    "Protects Sensitive Appliances",
+                    "Eliminates Spark & Overload Risk",
+                    "Neat Fixture & Wiring Finish",
+                    "Tested Circuit Load Balance"
+                  ],
+                  "checklistTitle": "When to Call an Electrician",
+                  "keyBenefits": [
+                    "Switchboard, socket, and MCB replacements",
+                    "Ceiling fan, exhaust, and light installation",
+                    "Short-circuit and load troubleshooting",
+                    "Safety-first insulated tooling"
+                  ],
+                  "idealFor": [
+                    "Frequently tripping breakers or buzzing panels",
+                    "Warm, discolored, or loose wall outlets and switches",
+                    "Ceiling fan, chandelier, or LED fixture installation",
+                    "Dedicated power points for heavy home appliances",
+                    "Flickering lights caused by loose neutral connections"
+                  ],
+                  "processTitle": "How Electrical Service Works",
+                  "processSubtitle": "Safety-first inspection, neat installation, and load testing.",
+                  "processSteps": [
+                    {
+                      "title": "Circuit Isolation",
+                      "description": "Safely shut off and test the target line before work."
+                    },
+                    {
+                      "title": "Fault & Load Check",
+                      "description": "Inspect wiring gauge, breaker rating, and connections."
+                    },
+                    {
+                      "title": "Repair or Install",
+                      "description": "Mount fixtures or replace switches with clean termination."
+                    },
+                    {
+                      "title": "Voltage Test",
+                      "description": "Verify stable power delivery and proper grounding."
+                    }
+                  ]
+                },
+                {
+                  "slug": "deep-cleaning",
+                  "name": "Deep Cleaning",
+                  "priceFrom": "$149",
+                  "image": "/s4.webp",
+                  "secondaryImage": "/s4.webp",
+                  "checklistImage": "/s4.webp",
+                  "heading": "Full Home, Kitchen,",
+                  "headingHighlight": "Bathroom & Sofa Cleaning",
+                  "desc1": "Remove baked-on kitchen grease, hard-water scale, and deep-seated dust with our trained multi-person cleaning crew.",
+                  "overviewTitle": "Room-by-Room Deep Sanitization",
+                  "desc2": "Unlike routine surface sweeping, our deep clean targets cabinet interiors, tile grout, exhaust fans, window tracks, and upholstered seating.",
+                  "desc3": "We use surface-safe, non-corrosive solutions and commercial vacuums so wood, stone, and fabrics stay protected while looking refreshed.",
+                  "quickStats": [
+                    { "topLabel": "Trained", "label": "Multi-Person Crew" },
+                    { "topLabel": "Products", "label": "Surface-Safe" },
+                    { "topLabel": "Equipment", "label": "HEPA & Steam" },
+                    { "topLabel": "Satisfaction", "label": "Checklist Verified" }
+                  ],
+                  "benefitsTitle": "Benefits of Professional Deep Cleaning",
+                  "benefits": [
+                    "Removes Stubborn Grease & Scale",
+                    "Allergen & Dust Mite Reduction",
+                    "Restores Tile & Fixture Shine",
+                    "Saves Hours of Heavy Effort"
+                  ],
+                  "checklistTitle": "Ideal For These Situations",
+                  "keyBenefits": [
+                    "Degreasing kitchen chimneys, tiles, and cabinets",
+                    "Descaling bathroom fittings and floor grout",
+                    "Shampoo and vacuum care for sofas and mattresses",
+                    "Trained multi-person cleaning crew"
+                  ],
+                  "idealFor": [
+                    "Move-in or move-out apartment and home turnovers",
+                    "Pre-holiday or family hosting preparation",
+                    "Post-renovation fine dust and paint-speck cleanup",
+                    "Seasonal kitchen degreasing and bathroom descaling",
+                    "Refreshing fabric sofas, rugs, and mattresses"
+                  ],
+                  "processTitle": "How Deep Cleaning Works",
+                  "processSubtitle": "Structured top-to-bottom cleaning for spotless results.",
+                  "processSteps": [
+                    {
+                      "title": "Walkthrough",
+                      "description": "Note delicate surfaces and high-priority stain areas."
+                    },
+                    {
+                      "title": "Dry Dust & HEPA",
+                      "description": "Vacuum ceilings, vents, tracks, and upholstery first."
+                    },
+                    {
+                      "title": "Degrease & Descale",
+                      "description": "Scrub kitchen hoods, tiles, glass, and bath fixtures."
+                    },
+                    {
+                      "title": "Sanitize & Inspect",
+                      "description": "Mop floors and complete a final room-by-room check."
+                    }
+                  ]
+                },
+                {
+                  "slug": "carpentry",
+                  "name": "Carpentry",
+                  "priceFrom": "$59",
+                  "image": "/s5.webp",
+                  "secondaryImage": "/s5.webp",
+                  "checklistImage": "/s5.webp",
+                  "heading": "Furniture Repair, Hardware",
+                  "headingHighlight": "& Woodwork",
+                  "desc1": "Fix misaligned cabinet doors, jammed drawer slides, loose hinges, and wall-mounted shelving with precision carpentry.",
+                  "overviewTitle": "Everyday Woodwork & Hardware Restoration",
+                  "desc2": "Small hardware issues quickly worsen if left unchecked. Our carpenters plane swollen doors, reinforce joints, and replace worn channels smoothly.",
+                  "desc3": "We also handle level wall mounting for TV brackets, curtain rods, mirrors, and floating shelves with proper wall anchors.",
+                  "quickStats": [
+                    { "topLabel": "Skilled", "label": "Master Carpenters" },
+                    { "topLabel": "Precision", "label": "Laser-Level Fit" },
+                    { "topLabel": "Hardware", "label": "Clean Alignment" },
+                    { "topLabel": "Coverage", "label": "30-Day Warranty" }
+                  ],
+                  "benefitsTitle": "Benefits of Expert Carpentry",
+                  "benefits": [
+                    "Smooth Door & Drawer Gliding",
+                    "Secure Heavy Wall Mounting",
+                    "Extends Existing Furniture Life",
+                    "Clean Dust-Controlled Work"
+                  ],
+                  "checklistTitle": "Popular Carpentry Tasks",
+                  "keyBenefits": [
+                    "Door alignment, lock, and latch fitting",
+                    "Drawer channel and wardrobe hinge repair",
+                    "TV unit, shelf, and curtain rod mounting",
+                    "Precision hardware alignment"
+                  ],
+                  "idealFor": [
+                    "Doors rubbing against frames or failing to latch",
+                    "Sagging kitchen cabinet hinges and stuck drawers",
+                    "Deadbolt, smart latch, and handle replacements",
+                    "Mounting TVs, curtain rods, and floating shelves",
+                    "Tightening wobbly dining chairs, beds, and tables"
+                  ],
+                  "processTitle": "How Carpentry Service Works",
+                  "processSubtitle": "Accurate measurements, clean fittings, and smooth movement.",
+                  "processSteps": [
+                    {
+                      "title": "Measure & Mark",
+                      "description": "Check alignment, stud positions, and clearance."
+                    },
+                    {
+                      "title": "Hardware Prep",
+                      "description": "Select matching hinges, channels, or anchors."
+                    },
+                    {
+                      "title": "Fit & Reinforce",
+                      "description": "Install, plane, or tighten joints with precision."
+                    },
+                    {
+                      "title": "Smoothness Check",
+                      "description": "Test opening, closing, and load stability."
+                    }
+                  ]
+                },
+                {
+                  "slug": "appliance-repair",
+                  "name": "Appliance Repair",
+                  "priceFrom": "$69",
+                  "image": "/s6.webp",
+                  "secondaryImage": "/s6.webp",
+                  "checklistImage": "/s6.webp",
+                  "heading": "Washing Machine, Fridge,",
+                  "headingHighlight": "Microwave & Geyser",
+                  "desc1": "Fast diagnostics and genuine-grade repairs for essential household appliances so your daily routine stays uninterrupted.",
+                  "overviewTitle": "Multi-Brand Appliance Diagnostics & Repair",
+                  "desc2": "Our technicians test motors, drain pumps, thermostats, heating elements, and control boards to pinpoint the root fault accurately.",
+                  "desc3": "You receive a clear repair quote before any spare part is replaced, helping you decide confidently between repair and upgrade.",
+                  "quickStats": [
+                    { "topLabel": "Multi-Brand", "label": "Trained Techs" },
+                    { "topLabel": "Diagnostics", "label": "Root-Cause Test" },
+                    { "topLabel": "Parts", "label": "Upfront Approval" },
+                    { "topLabel": "Coverage", "label": "30-Day Warranty" }
+                  ],
+                  "benefitsTitle": "Benefits of Timely Appliance Service",
+                  "benefits": [
+                    "Avoids Costly Replacement",
+                    "Restores Peak Energy Efficiency",
+                    "Prevents Water or Electrical Faults",
+                    "Transparent Spare Part Quotes"
+                  ],
+                  "checklistTitle": "Appliances & Symptoms We Handle",
+                  "keyBenefits": [
+                    "Top-load and front-load washer servicing",
+                    "Refrigerator cooling and thermostat checks",
+                    "Geyser heating element and safety checks",
+                    "Upfront spare part approval"
+                  ],
+                  "idealFor": [
+                    "Washers not draining, spinning, or displaying error codes",
+                    "Refrigerators not cooling evenly or frosting excessively",
+                    "Microwaves running without heating food properly",
+                    "Water heaters taking too long or tripping safety switches",
+                    "Noisy appliance bearings, belts, or drain pumps"
+                  ],
+                  "processTitle": "How Appliance Repair Works",
+                  "processSubtitle": "Structured testing, upfront part approval, and run-cycle verification.",
+                  "processSteps": [
+                    {
+                      "title": "Fault Testing",
+                      "description": "Run component diagnostics on sensors, motors, and relays."
+                    },
+                    {
+                      "title": "Repair Quote",
+                      "description": "Share exact labor and replacement part costs upfront."
+                    },
+                    {
+                      "title": "Part Replacement",
+                      "description": "Install tested components and secure wiring harnesses."
+                    },
+                    {
+                      "title": "Live Cycle Test",
+                      "description": "Run a test cycle to confirm normal operation."
+                    }
+                  ]
+                },
+                {
+                  "slug": "painting",
+                  "name": "Home Painting",
+                  "priceFrom": "$299",
+                  "image": "/s7.webp",
+                  "secondaryImage": "/s7.webp",
+                  "checklistImage": "/s7.webp",
+                  "heading": "Interior, Exterior, Accent",
+                  "headingHighlight": "Walls & Waterproofing",
+                  "desc1": "Refresh tired walls with smooth surface preparation, low-VOC washable paints, and crisp trim lines.",
+                  "overviewTitle": "Dust-Controlled Surface Prep & Smooth Finishes",
+                  "desc2": "A lasting paint job starts before the first coat—we cover floors and furniture, fill hairline cracks, sand uneven patches, and apply bonding primer.",
+                  "desc3": "Whether updating a single accent wall or repainting an entire home, our crew keeps timelines clear and leaves rooms spotless.",
+                  "quickStats": [
+                    { "topLabel": "Protection", "label": "Full Masking" },
+                    { "topLabel": "Paints", "label": "Low-VOC Options" },
+                    { "topLabel": "Prep", "label": "Sanding & Primer" },
+                    { "topLabel": "Timeline", "label": "On-Schedule" }
+                  ],
+                  "benefitsTitle": "Benefits of Professional Home Painting",
+                  "benefits": [
+                    "Smooth, Streak-Free Wall Finish",
+                    "Protects Furniture & Flooring",
+                    "Seals Dampness & Hairline Cracks",
+                    "Brightens Living Spaces Instantly"
+                  ],
+                  "checklistTitle": "Best For Your Space When",
+                  "keyBenefits": [
+                    "Wall putty, sanding, and primer prep",
+                    "Washable interior and weatherproof exterior coats",
+                    "Furniture and floor masking protection",
+                    "Clear project timeline and finish guarantee"
+                  ],
+                  "idealFor": [
+                    "Scuffed, faded, or stained interior living room walls",
+                    "Peeling paint or minor moisture patches near windows",
+                    "Creating a modern feature or accent wall",
+                    "Move-in refresh or pre-listing home makeover",
+                    "Weather-resistant exterior trim and balcony coats"
+                  ],
+                  "processTitle": "How Home Painting Works",
+                  "processSubtitle": "Careful masking, multi-stage surface prep, and crisp coats.",
+                  "processSteps": [
+                    {
+                      "title": "Cover & Mask",
+                      "description": "Wrap furniture, floors, and trims with protective sheets."
+                    },
+                    {
+                      "title": "Patch & Prime",
+                      "description": "Fill cracks, sand smooth, and apply sealing primer."
+                    },
+                    {
+                      "title": "Coat Application",
+                      "description": "Apply even coats with sharp corner and trim cutting."
+                    },
+                    {
+                      "title": "Unmask & Clean",
+                      "description": "Remove tape cleanly and inspect under bright light."
+                    }
+                  ]
+                },
+                {
+                  "slug": "pest-control",
+                  "name": "Pest Control",
+                  "priceFrom": "$89",
+                  "image": "/s8.webp",
+                  "secondaryImage": "/s8.webp",
+                  "checklistImage": "/s8.webp",
+                  "heading": "Cockroach, Termite, Ant",
+                  "headingHighlight": "& Rodent Control",
+                  "desc1": "Protect kitchens, pantries, and bedrooms from household pests using targeted, low-odor treatments safe for families.",
+                  "overviewTitle": "Targeted & Low-Odor Home Pest Management",
+                  "desc2": "Instead of harsh, messy sprays, our specialists apply precision gel baits in cabinet hinges, appliance crevices, and plumbing entry points.",
+                  "desc3": "We also inspect moisture zones and structural gaps to help prevent recurring infestations across seasons.",
+                  "quickStats": [
+                    { "topLabel": "Formula", "label": "Low-Odor Gel" },
+                    { "topLabel": "Family", "label": "Kid & Pet Safe" },
+                    { "topLabel": "Kitchen", "label": "No Emptying" },
+                    { "topLabel": "Protection", "label": "Long-Lasting" }
+                  ],
+                  "benefitsTitle": "Benefits of Targeted Pest Control",
+                  "benefits": [
+                    "Eliminates Hidden Nest Colonies",
+                    "No Strong Chemical Fumes",
+                    "No Need to Empty Kitchen Racks",
+                    "Prevents Food Contamination"
+                  ],
+                  "checklistTitle": "When to Schedule Pest Treatment",
+                  "keyBenefits": [
+                    "Odorless cockroach and ant gel treatment",
+                    "Targeted entry-point exclusion advice",
+                    "Safe for homes with kids and elders",
+                    "Follow-up protection options"
+                  ],
+                  "idealFor": [
+                    "Spotting cockroaches near kitchen sinks or warm appliances",
+                    "Ant trails along countertops, windows, and baseboards",
+                    "Preventive quarterly treatment for apartments and homes",
+                    "Wood-borer or termite signs near doorframes and storage",
+                    "Rodent entry around utility ducts and garages"
+                  ],
+                  "processTitle": "How Pest Control Works",
+                  "processSubtitle": "Inspection, precision baiting, and preventive sealing guidance.",
+                  "processSteps": [
+                    {
+                      "title": "Hotspot Audit",
+                      "description": "Check kitchen hinges, drains, ducts, and warm appliances."
+                    },
+                    {
+                      "title": "Targeted Baiting",
+                      "description": "Apply odorless gel dots and barrier treatments cleanly."
+                    },
+                    {
+                      "title": "Entry Advice",
+                      "description": "Highlight gaps or moisture leaks attracting pests."
+                    },
+                    {
+                      "title": "Follow-Up Plan",
+                      "description": "Share simple post-treatment care and re-check schedule."
+                    }
+                  ]
+                },
+                {
+                  "slug": "ro-water-purifier",
+                  "name": "RO Water Purifier",
+                  "priceFrom": "$65",
+                  "image": "/s9.webp",
+                  "secondaryImage": "/s9.webp",
+                  "checklistImage": "/s9.webp",
+                  "heading": "RO Servicing, Filter",
+                  "headingHighlight": "Replacement & TDS Check",
+                  "desc1": "Keep your drinking water pure, fresh-tasting, and mineral-balanced with scheduled filter and membrane care.",
+                  "overviewTitle": "Complete RO Filter & Tank Sanitization",
+                  "desc2": "Over time, sediment and carbon cartridges clog and reduce purification efficiency. Our technicians flush housings, sanitize the storage tank, and replace worn stages.",
+                  "desc3": "We measure input and output TDS levels accurately so your water tastes crisp and safe every day.",
+                  "quickStats": [
+                    { "topLabel": "Digital", "label": "TDS Calibration" },
+                    { "topLabel": "Hygiene", "label": "Tank Sanitized" },
+                    { "topLabel": "Filters", "label": "Genuine-Grade" },
+                    { "topLabel": "Flow", "label": "Pump Tested" }
+                  ],
+                  "benefitsTitle": "Benefits of Regular RO Maintenance",
+                  "benefits": [
+                    "Consistently Pure Drinking Water",
+                    "Balanced TDS & Crisp Taste",
+                    "Faster Tank Refill Speed",
+                    "Protects Booster Pump Life"
+                  ],
+                  "checklistTitle": "Signs Your RO Needs Servicing",
+                  "keyBenefits": [
+                    "Sediment, carbon, and RO membrane checks",
+                    "TDS and taste optimization",
+                    "Leakage and pump pressure inspection",
+                    "Compatible with major RO brands"
+                  ],
+                  "idealFor": [
+                    "Noticeable change in drinking water taste or odor",
+                    "Very slow water flow or tank taking hours to fill",
+                    "More than 6–12 months since the last filter change",
+                    "Water leaking from filter bowls or elbow connectors",
+                    "Filter change indicator blinking on your purifier"
+                  ],
+                  "processTitle": "How RO Servicing Works",
+                  "processSubtitle": "Hygienic filter swap, tank wash, and TDS verification.",
+                  "processSteps": [
+                    {
+                      "title": "TDS & Flow Check",
+                      "description": "Test raw and purified water TDS and reject flow rate."
+                    },
+                    {
+                      "title": "Tank Sanitization",
+                      "description": "Drain, scrub, and sanitize the internal storage tank."
+                    },
+                    {
+                      "title": "Filter Replacement",
+                      "description": "Swap sediment, carbon, or RO membrane cartridges."
+                    },
+                    {
+                      "title": "Final TDS Calibration",
+                      "description": "Adjust TDS controller and verify zero connector leaks."
+                    }
+                  ]
+                },
+                {
+                  "slug": "salon-at-home",
+                  "name": "Salon at Home",
+                  "priceFrom": "$75",
+                  "image": "/s10.webp",
+                  "secondaryImage": "/s10.webp",
+                  "checklistImage": "/s10.webp",
+                  "heading": "Hygienic Grooming, Hair",
+                  "headingHighlight": "& Skin Care at Home",
+                  "desc1": "Enjoy relaxing facials, hair care, and grooming in the comfort and privacy of your home with single-use hygiene kits.",
+                  "overviewTitle": "Spa-Grade Care Without Salon Commutes",
+                  "desc2": "Our trained beauticians arrive with sanitized tools, fresh disposable sheets, and sealed single-use product sachets.",
+                  "desc3": "Everything is set up neatly in your preferred room and cleared away afterward so you can unwind completely.",
+                  "quickStats": [
+                    { "topLabel": "Hygiene", "label": "Single-Use Kits" },
+                    { "topLabel": "Trained", "label": "Verified Pros" },
+                    { "topLabel": "Comfort", "label": "Zero Travel" },
+                    { "topLabel": "Cleanup", "label": "100% Mess-Free" }
+                  ],
+                  "benefitsTitle": "Benefits of Salon at Home",
+                  "benefits": [
+                    "Complete Privacy & Comfort",
+                    "Sealed Single-Use Product Kits",
+                    "No Traffic or Waiting Room",
+                    "Flexible Morning-to-Evening Slots"
+                  ],
+                  "checklistTitle": "Perfect For",
+                  "keyBenefits": [
+                    "Hygienic single-use kits and sanitized tools",
+                    "Relaxing facial, cleanup, and hair care",
+                    "Flexible home appointment slots",
+                    "Zero travel hassle"
+                  ],
+                  "idealFor": [
+                    "Busy workweeks when visiting a salon is inconvenient",
+                    "Pre-event glow facials, hair styling, and grooming",
+                    "Relaxing weekend self-care in your own space",
+                    "Parents or seniors who prefer doorstep appointments",
+                    "Hygienic, personalized one-on-one attention"
+                  ],
+                  "processTitle": "How Salon at Home Works",
+                  "processSubtitle": "Clean setup, relaxing session, and spotless wrap-up.",
+                  "processSteps": [
+                    {
+                      "title": "Hygienic Setup",
+                      "description": "Lay down disposable sheets and sanitize all tools."
+                    },
+                    {
+                      "title": "Skin & Hair Consult",
+                      "description": "Confirm product suitability for your skin or hair type."
+                    },
+                    {
+                      "title": "Relaxing Session",
+                      "description": "Perform your chosen facial, grooming, or hair service."
+                    },
+                    {
+                      "title": "Clean Wrap-Up",
+                      "description": "Pack disposables and leave your space spotless."
+                    }
+                  ]
+                },
+                {
+                  "slug": "packers-movers",
+                  "name": "Packers & Movers",
+                  "priceFrom": "$349",
+                  "image": "/s11.webp",
+                  "secondaryImage": "/s11.webp",
+                  "checklistImage": "/s11.webp",
+                  "heading": "Safe Local Shifting",
+                  "headingHighlight": "& Household Relocation",
+                  "desc1": "Move apartments, furniture, and fragile boxes smoothly with multi-layer protective packing and organized transport.",
+                  "overviewTitle": "Damage-Free Packing & Organized Moving",
+                  "desc2": "Our relocation crew wraps glass, electronics, and wooden furniture in bubble wrap, corrugated sheets, and stretch film before loading.",
+                  "desc3": "Boxes are labeled by room so unloading and unpacking at your new home stays fast and stress-free.",
+                  "quickStats": [
+                    { "topLabel": "3-Layer", "label": "Protective Wrap" },
+                    { "topLabel": "Labeled", "label": "Room-Wise Boxes" },
+                    { "topLabel": "Pricing", "label": "Volume Estimate" },
+                    { "topLabel": "Delivery", "label": "On-Schedule" }
+                  ],
+                  "benefitsTitle": "Benefits of Professional Movers",
+                  "benefits": [
+                    "Scratch-Free Furniture Handling",
+                    "Organized Room-by-Room Labels",
+                    "Zero Heavy Lifting Strain",
+                    "Transparent Upfront Quote"
+                  ],
+                  "checklistTitle": "Ideal For Your Move When",
+                  "keyBenefits": [
+                    "Corrugated, bubble, and stretch wrapping",
+                    "Systematic loading and unloading",
+                    "Transparent volume-based estimates",
+                    "On-schedule local delivery"
+                  ],
+                  "idealFor": [
+                    "Studio, 1BHK, 2BHK, or multi-bedroom local shifts",
+                    "Moving fragile glassware, TVs, and home office setups",
+                    "Relocating heavy beds, sofas, and appliances safely",
+                    "Need packing cartons and protective wrap supplied",
+                    "Tight building elevator or weekend moving windows"
+                  ],
+                  "processTitle": "How Packers & Movers Works",
+                  "processSubtitle": "Structured packing, secure transit, and room-wise placement.",
+                  "processSteps": [
+                    {
+                      "title": "Inventory Check",
+                      "description": "Confirm item count, fragile pieces, and vehicle size."
+                    },
+                    {
+                      "title": "Multi-Layer Pack",
+                      "description": "Wrap furniture and box household items with labels."
+                    },
+                    {
+                      "title": "Safe Loading",
+                      "description": "Load and strap items securely for smooth transit."
+                    },
+                    {
+                      "title": "Unload & Place",
+                      "description": "Place boxes and furniture in designated rooms."
+                    }
+                  ]
+                },
+                {
+                  "slug": "smart-home",
+                  "name": "Smart Home Setup",
+                  "priceFrom": "$79",
+                  "image": "/s12.webp",
+                  "secondaryImage": "/s12.webp",
+                  "checklistImage": "/s12.webp",
+                  "heading": "CCTV Cameras, Smart Locks",
+                  "headingHighlight": "& Wi-Fi Devices",
+                  "desc1": "Upgrade home security and everyday convenience with clean hardware installation, concealed wiring, and mobile app pairing.",
+                  "overviewTitle": "Clean Installation & App Configuration",
+                  "desc2": "Buying smart devices is easy—mounting them at the right viewing angle and configuring reliable Wi-Fi alerts takes technical care.",
+                  "desc3": "Our technicians mount cameras, smart doorbells, locks, and Wi-Fi switches neatly, then walk you through app controls.",
+                  "quickStats": [
+                    { "topLabel": "Clean", "label": "Cable Routing" },
+                    { "topLabel": "Setup", "label": "App & Wi-Fi Sync" },
+                    { "topLabel": "Angles", "label": "Optimal Coverage" },
+                    { "topLabel": "Demo", "label": "Live Walkthrough" }
+                  ],
+                  "benefitsTitle": "Benefits of Pro Smart Home Setup",
+                  "benefits": [
+                    "Blind-Spot-Free Camera Angles",
+                    "Neat, Concealed Cable Routing",
+                    "Instant Phone Alerts Configured",
+                    "Hands-On App Usage Walkthrough"
+                  ],
+                  "checklistTitle": "Devices & Setups We Cover",
+                  "keyBenefits": [
+                    "Indoor and outdoor camera angle setup",
+                    "Smart switch, lock, and doorbell installation",
+                    "Mobile app pairing and basic walkthrough",
+                    "Concealed wire management"
+                  ],
+                  "idealFor": [
+                    "Indoor baby/pet cams and outdoor entry security cameras",
+                    "Smart video doorbells and keyless deadbolt locks",
+                    "Smart Wi-Fi light switches and voice-assistant pairing",
+                    "Eliminating Wi-Fi dead zones with mesh routers",
+                    "Organizing dangling power adapters and cables"
+                  ],
+                  "processTitle": "How Smart Home Setup Works",
+                  "processSubtitle": "Placement check, neat mounting, and live app pairing.",
+                  "processSteps": [
+                    {
+                      "title": "Signal & Angle Check",
+                      "description": "Test Wi-Fi strength and field of view at mount points."
+                    },
+                    {
+                      "title": "Secure Mounting",
+                      "description": "Install brackets, locks, or switches with clean wiring."
+                    },
+                    {
+                      "title": "App & Cloud Pair",
+                      "description": "Connect devices to your phone and set motion zones."
+                    },
+                    {
+                      "title": "User Walkthrough",
+                      "description": "Demonstrate live view, alerts, and sharing controls."
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "WhyChooseUs": {
+          "variants": {
+            "NestWhyChooseUs1": {
+              "badge": "WHY CHOOSE US",
+              "title": "Why Homeowners Trust",
+              "titleHighlight": "NestCare",
+              "description": "We combine reliable scheduling, skilled professionals, and clear pricing so every home task gets done right the first time.",
+              "image": "/s4.webp",
+              "features": [
+                {
+                  "id": 1,
+                  "title": "Verified Professionals",
+                  "description": "Every technician goes through identity verification and skill screening.",
+                  "icon": "shield"
+                },
+                {
+                  "id": 2,
+                  "title": "On-Time Arrival",
+                  "description": "Clear time slots and timely updates so you never wait around all day.",
+                  "icon": "clock"
+                },
+                {
+                  "id": 3,
+                  "title": "Upfront Rate Card",
+                  "description": "Know inspection and service charges in advance with zero surprise fees.",
+                  "icon": "tag"
+                },
+                {
+                  "id": 4,
+                  "title": "Service Warranty",
+                  "description": "Post-service coverage on eligible repairs and servicing for peace of mind.",
+                  "icon": "check"
+                }
+              ]
+            }
+          }
+        },
+        "Offers": {
+          "variants": {
+            "NestOffers1": {
+              "badge": "COMBOS & OFFERS",
+              "title": "Save More With Home Care Bundles",
+              "description": "Bundle frequent maintenance tasks together for better value and fewer separate visits.",
+              "ctaText": "Book Combo",
+              "viewAllText": "View All Offers",
+              "viewAllHref": "/offers",
+              "items": [
+                {
+                  "id": 1,
+                  "title": "2x AC Jet Servicing Pack",
+                  "subtitle": "Ideal for bedrooms and living room",
+                  "price": "$129",
+                  "originalPrice": "$169",
+                  "tag": "Popular Combo",
+                  "image": "/s1.webp",
+                  "ctaHref": "/book?combo=ac-twin-pack"
+                },
+                {
+                  "id": 2,
+                  "title": "Kitchen + Bathroom Deep Clean",
+                  "subtitle": "Complete degreasing and sanitization",
+                  "price": "$199",
+                  "originalPrice": "$249",
+                  "tag": "Best Value",
+                  "image": "/s6.webp",
+                  "ctaHref": "/book?combo=kitchen-bath-clean"
+                },
+                {
+                  "id": 3,
+                  "title": "Home Fix & Electrical Saver",
+                  "subtitle": "Switches, fans, taps, and minor carpentry",
+                  "price": "$79",
+                  "originalPrice": "$109",
+                  "tag": "Quick Fix",
+                  "image": "/s11.webp",
+                  "ctaHref": "/book?combo=home-fix-saver"
+                }
+              ]
+            }
+          }
+        },
+        "Cities": {
+          "variants": {
+            "NestCities1": {
+              "badge": "SERVICE LOCATIONS • USA",
+              "title": "Cities We Serve in the",
+              "titleHighlight": "United States",
+              "description": "Select a city below to view local branch details, coverage, and contact information.",
+              "cardCtaText": "View City Details →",
+              "backLinkText": "← All USA Cities",
+              "detailTitlePrefix": "Home Services in",
+              "branchCardTitle": "Local Branch Info",
+              "highlightsTitle": "Why Book With Us Here",
+              "bookButtonHref": "/book",
+              "bookButtonTextPrefix": "BOOK IN",
+              "items": [
+                {
+                  "slug": "austin-tx",
+                  "name": "Austin, TX",
+                  "tagline": "Doorstep Home Services in Austin",
+                  "address": "401 Congress Ave, Suite 1500, Austin, TX 78701, USA",
+                  "phone": "+1 000 000 000",
+                  "email": "austin@nestcare.com",
+                  "summary": "Same-day HVAC, plumbing, electrical, and home maintenance across Greater Austin.",
+                  "description": "Our Austin team provides prompt HVAC servicing, plumbing repairs, electrical troubleshooting, and full-home deep cleaning across central and metro neighborhoods.",
+                  "highlights": [
+                    "Same-day and next-day appointment slots",
+                    "Background-checked local technicians",
+                    "Transparent upfront pricing before work starts"
+                  ]
+                },
+                {
+                  "slug": "dallas-tx",
+                  "name": "Dallas, TX",
+                  "tagline": "Doorstep Home Services in Dallas",
+                  "address": "1700 Pacific Ave, Floor 22, Dallas, TX 75201, USA",
+                  "phone": "+1 (214) 555-0192",
+                  "email": "dallas@nestcare.com",
+                  "summary": "Verified technicians serving residential neighborhoods and commercial spaces in Dallas.",
+                  "description": "Count on NestCare in Dallas for dependable AC tune-ups, appliance repairs, carpentry, and routine home maintenance with clean work standards.",
+                  "highlights": [
+                    "Fast dispatch across Dallas metro areas",
+                    "Quality-checked parts and neat cleanup",
+                    "Dedicated phone and email support"
+                  ]
+                },
+                {
+                  "slug": "denver-co",
+                  "name": "Denver, CO",
+                  "tagline": "Doorstep Home Services in Denver",
+                  "address": "1600 Broadway, Suite 1600, Denver, CO 80202, USA",
+                  "phone": "+1 (303) 555-0174",
+                  "email": "denver@nestcare.com",
+                  "summary": "Reliable home repair, deep cleaning, and seasonal care throughout Denver.",
+                  "description": "From seasonal heating and cooling checks to plumbing, electrical, and move-in cleaning, our Denver professionals keep homes running smoothly year-round.",
+                  "highlights": [
+                    "Seasonal home prep and maintenance",
+                    "Clear estimates with zero hidden fees",
+                    "On-time arrival windows"
+                  ]
+                },
+                {
+                  "slug": "chicago-il",
+                  "name": "Chicago, IL",
+                  "tagline": "Doorstep Home Services in Chicago",
+                  "address": "233 S Wacker Dr, Suite 4100, Chicago, IL 60606, USA",
+                  "phone": "+1 (312) 555-0165",
+                  "email": "chicago@nestcare.com",
+                  "summary": "Fast doorstep repairs, appliance care, and interior upkeep across Chicago.",
+                  "description": "Serving apartments and single-family homes across Chicago with skilled technicians for plumbing, electrical, appliance care, and deep cleaning.",
+                  "highlights": [
+                    "Experienced multi-unit and home service pros",
+                    "Flexible morning and evening slots",
+                    "Post-service support and peace of mind"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+  "Gallery": {
+          "variants": {
+            "NestGallery1": {
+              "badge": "GALLERY",
+              "title": "Recent Home Service Highlights",
+              "description": "",
+              "categories": [],
+              "items": [
+                { "id": 1, "category": "all", "title": "", "description": "", "image": "/s1.webp" },
+                { "id": 2, "category": "all", "title": "", "description": "", "image": "/s2.webp" },
+                { "id": 3, "category": "all", "title": "", "description": "", "image": "/s3.webp" },
+                { "id": 4, "category": "all", "title": "", "description": "", "image": "/s4.webp" },
+                { "id": 5, "category": "all", "title": "", "description": "", "image": "/s5.webp" },
+                { "id": 6, "category": "all", "title": "", "description": "", "image": "/s6.webp" },
+                { "id": 7, "category": "all", "title": "", "description": "", "image": "/s7.webp" },
+                { "id": 8, "category": "all", "title": "", "description": "", "image": "/s8.webp" },
+                { "id": 9, "category": "all", "title": "", "description": "", "image": "/s9.webp" },
+                { "id": 10, "category": "all", "title": "", "description": "", "image": "/s10.webp" },
+                { "id": 11, "category": "all", "title": "", "description": "", "image": "/s11.webp" },
+                { "id": 12, "category": "all", "title": "", "description": "", "image": "/s12.webp" }
+              ]
+            }
+          }
+        },
+        "Testimonials": {
+          "variants": {
+            "NestTestimonials1": {
+              "badge": "TESTIMONIALS",
+              "title": "What Our Customers Say",
+              "items": [
+                {
+                  "id": 1,
+                  "name": "Ananya Verma",
+                  "role": "Apartment Resident",
+                  "image": "/h2.webp",
+                  "review": "Booked AC servicing and switchboard repair together. The technician arrived on time, explained the issue clearly, and left the area spotless.",
+                  "rating": 5
+                },
+                {
+                  "id": 2,
+                  "name": "Rohan Kulkarni",
+                  "role": "Homeowner",
+                  "image": "/h3.webp",
+                  "review": "Their kitchen deep cleaning team did a thorough job before a family gathering. Pricing was transparent and booking took less than two minutes.",
+                  "rating": 5
+                },
+                {
+                  "id": 4,
+                  "name": "Meera Nair",
+                  "role": "Villa Owner",
+                  "image": "/h2.webp",
+                  "review": "Quick plumbing leak fix and RO filter servicing in one visit. Clean work, fair rates, and polite staff from booking to completion.",
+                  "rating": 5
+                },
+                {
+                  "id": 5,
+                  "name": "Rohan Kulkarni",
+                  "role": "Homeowner",
+                  "image": "/h3.webp",
+                  "review": "Their kitchen deep cleaning team did a thorough job before a family gathering. Pricing was transparent and booking took less than two minutes.",
+                  "rating": 5
+                },
+                {
+                  "id": 6,
+                  "name": "Ananya Verma",
+                  "role": "Apartment Resident",
+                  "image": "/h2.webp",
+                  "review": "Booked AC servicing and switchboard repair together. The technician arrived on time, explained the issue clearly, and left the area spotless.",
+                  "rating": 5
+                }
+              ]
+            }
+          }
+        },
+        "Blog": {
+          "variants": {
+            "NestBlog1": {
+              "badge": "OUR BLOG",
+              "title": "Home Maintenance Tips & Guides",
+              "description": "Practical checklists to keep appliances, plumbing, and interiors in top shape.",
+              "detailLayout": {
+                "sidebarTitle": "Recent Articles",
+                "defaultCategory": "Home Care Guide",
+                "backLinkText": "← Back to All Articles",
+                "takeawaysTitle": "Key Takeaways",
+                "tipsTitle": "Actionable Maintenance Steps",
+                "tipsSubtitle": "Follow these quick steps for lasting home performance.",
+                "helpCardImage": "/about.webp",
+                "helpCardTitle": "Need Expert Help?",
+                "helpCardSubtitle": "Book a Verified Technician",
+                "helpCardDescription": "Get same-day home service with upfront pricing and reliable care.",
+                "helpCardCtaText": "Book Service",
+                "helpCardCtaHref": "/book"
+              },
+              "posts": [
+                {
+                  "id": 1,
+                  "slug": "summer-ac-maintenance-checklist",
+                  "category": "AC & Cooling",
+                  "readTime": "4 min read",
+                  "title": "Summer AC Maintenance Checklist Before Peak Heat",
+                  "summary": "Simple steps to boost cooling efficiency, prevent water leakage, and lower electricity bills.",
+                  "date": "April 10, 2026",
+                  "author": "NestCare Editorial",
+                  "image": "/s1.webp",
+                  "galleryImages": [
+                    "/s8.webp",
+                    "/s9.webp"
+                  ],
+                  "relatedServiceLabel": "Book AC Service",
+                  "relatedServiceHref": "/services/ac-repair",
+                  "content": [
+                    "Clean or replace air filters every few weeks during peak summer so airflow stays strong and the compressor does not overwork.",
+                    "Schedule a jet-pump coil wash and drain-line flush before temperatures rise to avoid water dripping inside rooms.",
+                    "Check refrigerant pressure and thermostat calibration so cooling remains steady without spikes in power consumption."
+                  ],
+                  "takeawaysTitle": "Key Takeaways for Peak Summer Cooling",
+                  "keyTakeaways": [
+                    "Wash or replace mesh air filters every 3–4 weeks",
+                    "Clear drain trays and lines to prevent indoor water leaks",
+                    "Check coil cleanliness before high outdoor temperatures hit",
+                    "Keep outdoor condenser units free of dust and obstructions"
+                  ],
+                  "tipsTitle": "Quick Pre-Summer Routine",
+                  "tipsSubtitle": "Three simple steps to keep cooling smooth and efficient.",
+                  "proTips": [
+                    {
+                      "title": "Filter Care",
+                      "description": "Rinse dust off filters so air flows freely across evaporator coils."
+                    },
+                    {
+                      "title": "Drain Check",
+                      "description": "Ensure condensate water drains smoothly outside without backing up."
+                    },
+                    {
+                      "title": "Pro Tune-Up",
+                      "description": "Book jet servicing and pressure checks early in the season."
+                    }
+                  ]
+                },
+                {
+                  "id": 2,
+                  "slug": "prevent-kitchen-sink-clogs",
+                  "category": "Plumbing Care",
+                  "readTime": "3 min read",
+                  "title": "How to Prevent Kitchen Sink Clogs and Drain Odors",
+                  "summary": "Everyday habits that stop oil buildup and food debris from blocking household pipes.",
+                  "date": "May 18, 2026",
+                  "author": "NestCare Editorial",
+                  "image": "/s2.webp",
+                  "galleryImages": [
+                    "/s5.webp",
+                    "/s4.webp"
+                  ],
+                  "relatedServiceLabel": "Book Plumbing Help",
+                  "relatedServiceHref": "/services/plumbing",
+                  "content": [
+                    "Wipe excess cooking oil and grease into a bin before washing pans, as solidified grease traps food particles inside drain bends.",
+                    "Use a fine mesh strainer over the sink drain and empty it regularly instead of rinsing peels or leftovers down the pipe.",
+                    "Flush the drain periodically with warm water and inspect under-sink traps for early signs of slow drainage or odor."
+                  ],
+                  "takeawaysTitle": "Daily Habits to Prevent Sink Blockages",
+                  "keyTakeaways": [
+                    "Never pour cooking oil or heavy grease directly into the sink",
+                    "Use a fine strainer basket and empty food scraps often",
+                    "Flush pipes periodically with warm water to clear residue",
+                    "Inspect under-sink P-traps and joints for early dampness"
+                  ],
+                  "tipsTitle": "Simple Drain Care Steps",
+                  "tipsSubtitle": "Keep kitchen sinks draining fast without harsh chemicals.",
+                  "proTips": [
+                    {
+                      "title": "Wipe Grease First",
+                      "description": "Dispose of cooled oil and pan residue in the trash before rinsing."
+                    },
+                    {
+                      "title": "Catch Food Debris",
+                      "description": "Keep a tight-fitting strainer in place during meal prep and dishwashing."
+                    },
+                    {
+                      "title": "Warm Water Flush",
+                      "description": "Run hot/warm water briefly after washing greasy utensils."
+                    }
+                  ]
+                },
+                {
+                  "id": 3,
+                  "slug": "monsoon-home-dampness-guide",
+                  "category": "Home & Interiors",
+                  "readTime": "4 min read",
+                  "title": "Protecting Walls and Woodwork From Monsoon Dampness",
+                  "summary": "Check seals, ventilation, and paint condition early to avoid moisture damage.",
+                  "date": "June 22, 2026",
+                  "author": "NestCare Editorial",
+                  "image": "/s10.webp",
+                  "galleryImages": [
+                    "/s5.webp",
+                    "/s6.webp"
+                  ],
+                  "relatedServiceLabel": "Explore Painting & Care",
+                  "relatedServiceHref": "/services/painting",
+                  "content": [
+                    "Inspect window caulking, balcony drainage outlets, and exterior wall cracks before heavy rain so seepage does not reach interior plaster.",
+                    "Keep wardrobes and wooden furniture slightly away from damp outer walls and improve room ventilation on humid days.",
+                    "Address blistering paint or damp patches promptly after checking the moisture source so the finish lasts longer."
+                  ],
+                  "takeawaysTitle": "Checklist to Prevent Dampness & Peeling",
+                  "keyTakeaways": [
+                    "Seal hairline cracks and check window/balcony drainage early",
+                    "Leave a small air gap behind wardrobes against exterior walls",
+                    "Run exhaust fans or cross-ventilate humid rooms regularly",
+                    "Fix the moisture source before repainting damaged patches"
+                  ],
+                  "tipsTitle": "Moisture Protection Steps",
+                  "tipsSubtitle": "Protect painted walls and wooden furniture through humid weather.",
+                  "proTips": [
+                    {
+                      "title": "Inspect Seams",
+                      "description": "Check window frames, sills, and balcony outlets for water entry."
+                    },
+                    {
+                      "title": "Air Circulation",
+                      "description": "Keep closets and corners aired out to reduce trapped humidity."
+                    },
+                    {
+                      "title": "Timely Touch-Up",
+                      "description": "Prime and repaint affected spots once surfaces dry completely."
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "Quote": {
+          "variants": {
+            "NestQuote1": {
+              "badge": "BOOK OR GET A QUOTE",
+              "title": "Schedule Your Home Service",
+              "description": "Tell us what needs attention and pick a convenient time slot. Our support team helps confirm availability quickly.",
+              "features": [
+                {
+                  "title": "Flexible Time Slots",
+                  "description": "Morning, afternoon, and evening slots to match your schedule."
+                },
+                {
+                  "title": "Clear Estimates",
+                  "description": "Transparent service details before work starts."
+                },
+                {
+                  "title": "Dedicated Support",
+                  "description": "Easy rescheduling and help whenever you need it."
+                }
+              ],
+              "callPrompt": "Need help choosing a service?",
+              "callSubprompt": "Call or message our support desk directly."
+            }
+          }
+        },
+        "FAQ": {
+          "variants": {
+            "NestFAQ1": {
+              "badge": "FAQ",
+              "title": "Frequently Asked Questions",
+              "description": "Quick answers about booking, technician safety, pricing, and warranty.",
+              "sidebarImage": "/hero.webp",
+              "supportCard": {
+                "title": "Still have a question?",
+                "subtitle": "Reach out to our team",
+                "phone": "+1 000 000 000",
+                "email": "support@xyz.com"
+              },
+              "items": [
+                {
+                  "question": "How do I book a service on NestCare?",
+                  "answer": "Select your required service or combo, choose your preferred date and time slot, and submit your address details."
+                },
+                {
+                  "question": "Are spare parts included in the base service price?",
+                  "answer": "Base visiting or servicing charges cover inspection and standard labor; any required spare parts are quoted separately with your approval."
+                },
+                {
+                  "question": "Can I reschedule or cancel a booking?",
+                  "answer": "Yes, you can reschedule or update your slot easily by contacting support before the technician is dispatched."
+                },
+                {
+                  "question": "Do services come with a warranty?",
+                  "answer": "Eligible repairs and servicing include a post-service warranty window—check the specific service details page for terms."
+                }
+              ]
+            }
+          }
+        },
+        "Contact": {
+          "variants": {
+            "NestContact1": {
+              "badge": "CONTACT US",
+              "title": "We Are Here to Help With Your Home",
+              "description": "Have a question about a service, combo, or booking? Connect with us anytime.",
+              "office": {
+                "title": "Our Office",
+                "address": "401 Congress Ave, Suite 1500, Austin, TX 78701, USA"
+              },
+              "call": {
+                "title": "Call Us",
+                "phone": "+1 000 000 000"
+              },
+              "email": {
+                "title": "Email Us",
+                "email": "support@xyz.com",
+                "note": "We respond within 24 hours"
+              },
+              "mapLocation": {
+                "embedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3445.847!2d-97.7431!3d30.2672!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8644b5097936c77d%3A0x80c5c75c470b13b!2s401%20Congress%20Ave%2C%20Austin%2C%20TX%2078701!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus",
+                "label": "NestCare US Office Location"
+              }
+            }
+          }
+        },
+        "PrivacyPolicy": {
+          "variants": {
+            "NestPrivacyPolicy1": {
+              "badge": "LEGAL • PRIVACY",
+              "title": "Privacy Policy",
+              "lastUpdated": "Last updated: December 2026",
+              "intro": "NestCare respects your privacy and protects the personal and service information you share when booking home care services.",
+              "clauses": [
+                {
+                  "heading": "Information We Collect",
+                  "body": "We collect contact details such as your name, phone number, email address, service address, and appointment preferences to schedule and deliver requested services."
+                },
+                {
+                  "heading": "How We Use Your Information",
+                  "body": "Your details are used to coordinate technician dispatch, send booking updates, share quotes or invoices, and respond to customer support inquiries."
+                },
+                {
+                  "heading": "Data Protection & Sharing",
+                  "body": "We only share necessary address and booking details with assigned service professionals and never sell your personal information to third-party data brokers."
+                }
+              ]
+            }
+          }
+        },
+        "Terms": {
+          "variants": {
+            "NestTerms1": {
+              "badge": "LEGAL • TERMS",
+              "title": "Terms & Conditions",
+              "lastUpdated": "Last updated: December 2026",
+              "intro": "By booking or using NestCare home services, you agree to the following service and scheduling terms.",
+              "clauses": [
+                {
+                  "heading": "Appointments & Rescheduling",
+                  "body": "Please ensure safe access to the service location during your selected time window. Rescheduling or cancellations are best requested before technician dispatch."
+                },
+                {
+                  "heading": "Pricing & Replacement Parts",
+                  "body": "Base service rates cover standard labor or inspection as listed. Any replacement parts, extra materials, or add-on tasks are confirmed upfront before work proceeds."
+                },
+                {
+                  "heading": "Service Warranty & Scope",
+                  "body": "Warranty coverage applies to eligible workmanship and parts within the stated period and excludes pre-existing structural or appliance defects outside the work scope."
+                }
+              ]
+            }
+          }
+        },
+    "Footer": {
+          "variants": {
+            "NestFooter1": {
+              "logo": "/finalwhitelogo.png",
+              "about": "NestCare provides reliable doorstep home services including AC care, plumbing, electrical, deep cleaning, carpentry, and more.",
+              "location": "401 Congress Ave, Suite 1500, Austin, TX 78701, USA",
+              "phone": "+1 000 000 000",
+              "email": "support@xyz.com",
+              "copyright": "© 2026 NestCare. All Rights Reserved.",
+              "privacyPolicyLabel": "Privacy Policy",
+              "privacyPolicyHref": "/privacy-policy",
+              "termsLabel": "Terms & Conditions",
+              "termsHref": "/terms",
+              "poweredByLabel": "Powered by",
+              "poweredByBrand": "Lestow",
+              "poweredByHref": "https://lestow.com"
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,69 +1,149 @@
-import Image from "next/image";
+import React from "react";
+import websiteData from "@/data/websiteData.json";
+import { WebsiteData } from "@/types/website";
+import Banner from "@/components/Banner";
+import About from "@/components/About";
+import Services from "@/components/Services";
+import WhyChooseUs from "@/components/WhyChooseUs";
+import Offers from "@/components/Offers";
+import Gallery from "@/components/Gallery";
+import Testimonials from "@/components/Testimonials";
+import Blog from "@/components/Blog";
+import Quote from "@/components/Quote";
+import FAQ from "@/components/Faq";
+import Contact from "@/components/Contact";
 
-export default function Home() {
+const typedData = websiteData as WebsiteData;
+const homeServices = typedData.categories.HomeServices;
+const template = homeServices.templateComponents["template-1"];
+const sections = homeServices.sections;
+
+export default function HomePage() {
+  const homeConfig = template.pages.home;
+
+  const renderSection = (key: string, componentName: string) => {
+    switch (key) {
+      case "Banner": {
+        const bannerKey = componentName as keyof typeof sections.Banner.variants;
+        return (
+          <Banner
+            key={key}
+            data={sections.Banner.variants[bannerKey] ?? sections.Banner.variants.NestBanner1}
+          />
+        );
+      }
+      case "About": {
+        const aboutKey = componentName as keyof typeof sections.About.variants;
+        return (
+          <About
+            key={key}
+            data={sections.About.variants[aboutKey] ?? sections.About.variants.NestAbout1}
+          />
+        );
+      }
+      case "Services": {
+        const servicesKey = componentName as keyof typeof sections.Services.variants;
+        return (
+          <Services
+            key={key}
+            data={
+              sections.Services.variants[servicesKey] ?? sections.Services.variants.NestServices1
+            }
+          />
+        );
+      }
+      case "WhyChooseUs": {
+        const whyKey = componentName as keyof typeof sections.WhyChooseUs.variants;
+        return (
+          <WhyChooseUs
+            key={key}
+            data={
+              sections.WhyChooseUs.variants[whyKey] ??
+              sections.WhyChooseUs.variants.NestWhyChooseUs1
+            }
+          />
+        );
+      }
+      case "Offers": {
+        const offersKey = componentName as keyof typeof sections.Offers.variants;
+        return (
+          <Offers
+            key={key}
+            data={sections.Offers.variants[offersKey] ?? sections.Offers.variants.NestOffers1}
+          />
+        );
+      }
+      case "Gallery": {
+        const galleryKey = componentName as keyof typeof sections.Gallery.variants;
+        return (
+          <Gallery
+            key={key}
+            data={
+              sections.Gallery.variants[galleryKey] ?? sections.Gallery.variants.NestGallery1
+            }
+          />
+        );
+      }
+      case "Testimonials": {
+        const testimonialsKey = componentName as keyof typeof sections.Testimonials.variants;
+        return (
+          <Testimonials
+            key={key}
+            data={
+              sections.Testimonials.variants[testimonialsKey] ??
+              sections.Testimonials.variants.NestTestimonials1
+            }
+          />
+        );
+      }
+      case "Blog": {
+        const blogKey = componentName as keyof typeof sections.Blog.variants;
+        return (
+          <Blog
+            key={key}
+            data={sections.Blog.variants[blogKey] ?? sections.Blog.variants.NestBlog1}
+          />
+        );
+      }
+      case "Quote": {
+        const quoteKey = componentName as keyof typeof sections.Quote.variants;
+        return (
+          <Quote
+            key={key}
+            data={sections.Quote.variants[quoteKey] ?? sections.Quote.variants.NestQuote1}
+            phone={typedData.common.phone}
+            email={typedData.common.email}
+          />
+        );
+      }
+      case "FAQ": {
+        const faqKey = componentName as keyof typeof sections.FAQ.variants;
+        return (
+          <FAQ
+            key={key}
+            data={sections.FAQ.variants[faqKey] ?? sections.FAQ.variants.NestFAQ1}
+          />
+        );
+      }
+      case "Contact": {
+        const contactKey = componentName as keyof typeof sections.Contact.variants;
+        return (
+          <Contact
+            key={key}
+            data={
+              sections.Contact.variants[contactKey] ?? sections.Contact.variants.NestContact1
+            }
+          />
+        );
+      }
+      default:
+        return null;
+    }
+  };
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+    <div className="w-full">
+      {homeConfig.components.map((item) => renderSection(item.key, item.component))}
     </div>
   );
 }
