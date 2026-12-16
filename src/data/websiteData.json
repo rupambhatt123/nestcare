@@ -6,7 +6,7 @@
     "email": "support@xyz.com",
     "address": "401 Congress Ave, Suite 1500, Austin, TX 78701, USA",
     "socialLinks": {
-      "facebook": "https://facebook.com",
+"youtube": "https://youtube.com",
       "instagram": "https://instagram.com",
       "whatsapp": "https://whatsapp.com"
     }
@@ -1575,12 +1575,12 @@
             }
           }
         },
-    "Footer": {
+  "Footer": {
           "variants": {
             "NestFooter1": {
               "logo": "/finalwhitelogo.png",
               "about": "NestCare provides reliable doorstep home services including AC care, plumbing, electrical, deep cleaning, carpentry, and more.",
-              "location": "401 Congress Ave, Suite 1500, Austin, TX 78701, USA",
+              "location": "401 Congress Ave, Suite 150, 78701, USA",
               "phone": "+1 000 000 000",
               "email": "support@xyz.com",
               "copyright": "© 2026 NestCare. All Rights Reserved.",
